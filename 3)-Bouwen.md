@@ -1,0 +1,2 @@
+Eerst heb ik gewerkt aan de sidebar van de pagina. Dit staat in een `<aside>` element 
+https://github.com/Robin1224/look-and-feel-corporate-identity/blob/a887735e3558e036affa56de72c030070a3d2b31/index.html#L16C5-L34C13

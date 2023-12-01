@@ -1,3 +1,7 @@
+# User story
+
+> [Ontwerp een webapplicatie waarmee een relatief klein bedrijf (tot ongeveer 100 man personeel) op een makkelijke, leuke manier geholpen wordt om zijn eigen handprint en footprint inzichtelijk te maken](https://github.com/fdnd-agency/crossmarx/issues/4)
+
 Tijdens de analysefase kwam ik er al snel achter dat deze opdracht lastig zou zijn in verband met het gebrek aan een huisstijl vanuit onze opdrachtgever.
 
 Wij hebben gezamenlijk als groep een huisstijl geprobeerd te maken, maar het was lastiger dan gedacht, al helemaal met het werk wat nodig was om daaromheen nog een styleguide te maken. 
